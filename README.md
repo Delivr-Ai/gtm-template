@@ -4,7 +4,7 @@ A Google Tag Manager tag template that loads the [Delivr.ai](https://delivr.ai) 
 
 ## Install
 
-1. In Google Tag Manager, open **Templates > Tag Templates > Search Gallery** and add **Delivr.ai Pixel**. Until it is listed, download `template.tpl` from this repository and use **New > Import**.
+1. In Google Tag Manager, open **Templates > Tag Templates > Search Gallery**, search for **Delivr.ai Pixel** and click **Add to workspace**. Review the permissions the template requests, then click **Add**. The template is listed in the [Community Template Gallery](https://tagmanager.google.com/gallery/#/owners/Delivr-Ai/templates/gtm-template).
 2. Create a tag from the template and enter your **Pixel ID**: the UUID in your install snippet, `https://cdn.delivr.ai/pixels/PIXEL_ID/p.js`.
 3. Trigger it on **Initialization - All Pages** (or All Pages) and publish.
 
